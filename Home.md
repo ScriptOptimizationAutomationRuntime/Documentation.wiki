@@ -6,7 +6,7 @@ What SOAR can do is it can fix some lightly bugged code (still in beta) (ACHDS),
 
 It also has a autocoding feature if you ask it to turn it on (autocode on)
 
-Also can be downloaded here.
+All 1.00.3 files are shown here.
 
 For more info on ACHDS or AVSS go to there wiki pages.
 
