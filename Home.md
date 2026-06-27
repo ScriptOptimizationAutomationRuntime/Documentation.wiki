@@ -1,12 +1,12 @@
-SOAR, stands for Script Optimization and Automation Runtime, is a advanced python system found and downloaded on www.soardownload.com. In the readme file you can find the list of commands, and so as in the wiki here.
+SOAR (Script Optimization and Automation Runtime) is an advanced Python-based runtime system designed to optimize code, manage project templates, and automate diagnostic tasks.
 
-This is the official wiki page. No other pages exist.
+This is the official wiki documentation workspace. No other help pages exist.
 
-What SOAR can do is it can fix some lightly bugged code (still in beta) (ACHDS), create projects of various codes and templates, have a extremely basic antivirus software (AVSS).
+SOAR provides a amount of modular utilities to streamline your local scripting environment
+- ACHDS (Advanced Code Helper Diagnostic System): Automatically scans, diagnoses, and fixes lightly bugged code scripts (currently in Beta).
 
-It also has a autocoding feature if you ask it to turn it on (autocode on)
+AVSS (Anti Virus SOAR Software): A built-in, extremely basic security utility to scan project files for scripting anomalies.Auto-Coding Engine: Generates automated code structures and project templates. You can delete the file if you do not trust or want this feature.
 
-All 1.00.3 files are shown here.
+File & Workspace Management: Creates, edits, and organizes structured project folders across various coding languages.
 
-For more info on ACHDS or AVSS go to there wiki pages.
-
+Macbook, Windows.
