@@ -1,4 +1,6 @@
-SOAR, stands for Script Optimization and Automation Runtime, is a advanced operating system found and downloaded on www.soardownload.com. In the readme file you can find the list of commands, and so as in the wiki here. 
+SOAR, stands for Script Optimization and Automation Runtime, is a advanced python system found and downloaded on www.soardownload.com. In the readme file you can find the list of commands, and so as in the wiki here.
+
+This is the official wiki page. No other pages exist.
 
 What SOAR can do is it can fix some lightly bugged code (still in beta) (ACHDS), create projects of various codes and templates, have a extremely basic antivirus software (AVSS).
 
