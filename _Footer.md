@@ -1,0 +1,1 @@
+© 2025 Philip Kluz. SOAR (Script Optimization and Automation Runtime) is copyrighted. Modifications, addons, and personal customizations are permitted. However, the original work may not be falsely credited or redistributed under another author's name. Please provide proper attribution to the original creator.
