@@ -1,1 +1,3 @@
-AVSS (Anti Virus SOAR Software) pronounced "ay ve es es" is a simple but working anti virus software that looks for suspicious programs/files and will terminate bad programs but will ask to delete files if needed. It has emergency protocols saying if you are in need of shutting down your computer if its about to be corrupted/there is a extreme virus and AVSS can or can't do anything about it.
+AVSS (Anti Virus SOAR Software), pronounced "ay-vee-es-es", is a simple yet effective antivirus utility that scans for suspicious programs and files. It will automatically terminate harmful active processes, but it will always ask for your explicit permission before deleting any files.
+
+It includes built-in emergency protocols designed to protect your hardware. If your operating system is at risk of imminent corruption or faces an extreme threat that cannot be neutralized manually, AVSS will safely trigger a system shutdown to prevent further data loss.
