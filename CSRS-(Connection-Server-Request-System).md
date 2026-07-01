@@ -1,3 +1,3 @@
-CSRS is a system where it will give a diagnostic on your wifi/network signal.
+The Connection Server Request System (CSRS) is a network diagnostic utility designed to analyze and evaluate Wi-Fi and network signal strength.
 
-It is the 3rd SOAR helper bot, and can also attempt to fix your signal to try and make it stronger (beta)
+Analyzes your current network connection to provide a detailed status report on signal quality. Operates as the third official helper bot within the SOAR ecosystem. Features an experimental tool that attempts to active-adjust and boost your network signal for a stronger, more stable connection (Beta).
